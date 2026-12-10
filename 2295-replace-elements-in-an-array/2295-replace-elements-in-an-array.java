@@ -12,7 +12,6 @@ class Solution {
             int newval=op[1];
             nums[map.get(oldval)]=newval;
             map.put(newval,map.get(oldval));
-            map.remove(oldval);
         }
         return nums;
     }
