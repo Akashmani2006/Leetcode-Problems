@@ -45,8 +45,6 @@ class Solution {
                 suffix[i]=-1;
             }
         }
-        System.out.println(Arrays.toString(prefix));
-        System.out.println(Arrays.toString(suffix));
         for(int i=0;i<m;i++)
         {
             int prev=prefix[i];
