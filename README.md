@@ -140,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
+## Database
+|  |
+| ------- |
+| [1148-article-views-i](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/1148-article-views-i) |
 <!---LeetCode Topics End-->
