@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2365-task-scheduler-ii](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2365-task-scheduler-ii) |
 | [2747-count-zero-request-servers](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -72,11 +74,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2747-count-zero-request-servers](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -183,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Akashmani2006/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
